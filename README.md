@@ -69,9 +69,7 @@
 
 ![GitHub Prize](https://github-profile-trophy-tawny.vercel.app/?username=DaiShiBo369&theme=onedark&column=7)
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=41245552" target="_blank" style="display: block" align="center">
-  <img alt="Dashboard stats of @DaiShiBo369" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=41245552&image_size=auto&color_scheme=dark" width="771" height="auto">
-</a>
+
 
 <br>
 <p align="center">
