@@ -1,77 +1,71 @@
 <div align="center">
-
-<!-- 动态打字机特效 (展示你的核心标签) -->
-<a href="https://disboundary.top">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Hello%2C+I'm+disboundary+(DaiShiBo369);Physics+%40+Tsinghua+University;Building+Embodied+AI+%26+Spatial+Computing;Bridging+the+gap+between+Atoms+and+Bits;Learning.Execute()%3B" alt="Typing SVG" />
-</a>
-
-<p align="center">
-  <em>"Redefining boundaries via Physics Simulation, AI Agents, and Full-Stack Engineering."</em>
-</p>
-
-<!-- 动态社交/链接徽章 -->
-<p align="center">
-  <a href="https://disboundary.top"><img src="https://img.shields.io/badge/Blog-disboundary.top-000000?style=for-the-badge&logo=icloud&logoColor=white" alt="Blog"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Tsinghua-Physics-82318E?style=for-the-badge&logo=book&logoColor=white" alt="Tsinghua"></a>
-</p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10152d,50:5145a8,100:00b9cf&amp;height=220&amp;section=header&amp;text=DISBOUNDARY&amp;fontSize=64&amp;fontColor=ffffff&amp;animation=fadeIn&amp;desc=Shibo%20Dai%20%2F%20Physics%20AI&amp;descSize=18&amp;descAlignY=72" alt="Disboundary — Shibo Dai" />
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Learning+the+physics+of+the+world.;Neural+operators+%2B+Physical+simulation;Beyond+the+boundaries+of+disciplines." alt="Research interests" /></a>
+  <br/>
+  <a href="https://daishibo.top"><img src="https://img.shields.io/badge/ACADEMIC-HOMEPAGE-5145a8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Academic homepage" /></a>
+  <a href="https://disboundary.top"><img src="https://img.shields.io/badge/DISBOUNDARY-BLOG-087e99?style=for-the-badge&amp;logo=astro&amp;logoColor=white" alt="Blog" /></a>
+  <a href="https://github.com/DaiShiBo369?tab=repositories"><img src="https://img.shields.io/badge/OPEN-SOURCE-30364e?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
 </div>
 
----
+## `> whoami`
 
-### ⚛️ Engineering Architecture 
-> *Building systems from theoretical physics down to bare-metal hardware.*
+```yaml
+name: Shibo Dai / 戴士博
+alias: Disboundary
+university: Tsinghua University
+majors: [Mathematical Foundation Science, Software Engineering]
+research:
+  - Physics AI & Neural Operators
+  - Learning to Optimize & Differentiable Simulation
+  - Embodied Intelligence & Physical World Modeling
+  - High-Performance Scientific Computing
+```
 
-**🧠 The Brain: AI & Logic**
-<br>
-<!-- 使用 skill-icons 动态生成技能图标 -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=pytorch,python,tensorflow,bots&theme=dark" />
-</a>
-- **Focus:** Machine Learning, Autonomous Agents orchestration (Claude/LLMs).
+## `> toolkit --list`
 
-**🌌 The Environment: Simulation & XR**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,blender&theme=dark" />
-</a>
-- **Focus:** **NVIDIA Isaac Lab**, Unity Spatial Computing, AR/VR Physics Simulations.
-
-**⚙️ The Infrastructure: Full-Stack & Hardware**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=arduino,linux,ubuntu,react,ts,nodejs&theme=dark" />
-</a>
-- **Focus:** Hardware-in-the-loop (Arduino), Virtual Machines setup, Web Frontend/Backend.
-
----
-
-### 🏆 Engineering Milestones
-
-| Award / Project | Domain | Description |
-| :--- | :--- | :--- |
-| **1st Prize** | Spatial Computing | **"Lingjing Chuangxiang" AR-VR Challenge** - Immersive Unity development. |
-| **1st Prize** | Problem_Solving AI Agent  | **"4th Weiyang City AI Competition** - Full-Stack AI Agent Solutions for Problem-Solving. |
-| **2nd Prize** | Vision AI Agent | **3rd Weiyang City AI Competition** - Engineered agentic workflows. |
-| **Building** | Personal Tech Blog | Deploying `disboundary.top` using modern web frameworks. |
-| **Building** | Online test for Occupation Option | Deploying `wyti.top` with realistic data from interviews. |
-
----
-
-### 📊 System Telemetry (实时系统遥测)
 <div align="center">
-  <!-- 替换 [YourGitHubName] 为你的 GitHub ID -->
-  <img src="https://github-readme-stats.vercel.app/api?username=[DaiShiBo369]&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[DaiShiBo369]&theme=tokyonight&hide_border=true&background=0D1117" width="48%" />
+  <a href="https://github.com/tandpfun/skill-icons"><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,linux,git,github,docker,bash,cmake,js,ts,vue&amp;perline=6" alt="Python, C++, PyTorch, Linux, Git, GitHub, Docker, Bash, CMake, JavaScript, TypeScript, Vue" /></a>
 </div>
 
-<!-- 底部留白与签名 -->
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=DaiShiBo369&theme=dark&hide_border=true&locale=zh_Hans&short_numbers=true&date_format=%5BY.%5Dn.j&exclude_days=Sun%2CSat&card_width=771)](https://git.io/streak-stats)
+## `> experiments`
 
-![GitHub Prize](https://github-profile-trophy-tawny.vercel.app/?username=DaiShiBo369&theme=onedark&column=7)
+| Area | Exploring |
+| :--- | :--- |
+| 🌊 Neural operators | Geometry-aware physical field prediction and dynamics |
+| 🧬 Physical simulation | Differentiable solvers and learned optimization |
+| 🤖 Embodied AI | Physical world modeling and robotic interaction |
+| ⚡ Scientific computing | GPU acceleration and high-performance systems |
 
+More about my research: **[daishibo.top](https://daishibo.top)** · Notes & ideas: **[disboundary.top](https://disboundary.top)**
 
+## `> git --visualize`
 
-<br>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=disboundary.top&fontSize=24&fontAlignY=80" />
-</p>
+<div align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaiShiBo369&amp;theme=tokyonight" alt="GitHub contribution activity" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DaiShiBo369&amp;theme=tokyonight" alt="GitHub stats" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DaiShiBo369&amp;theme=tokyonight" alt="Repositories per language" />
+</div>
+
+## `> contribution.city --render`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
+    <img width="100%" src="./profile-3d-contrib/profile-season-animate.svg" alt="3D contribution calendar" />
+  </picture>
+</div>
+
+## `> pacman --eat-commits`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaiShiBo369/DaiShiBo369/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaiShiBo369/DaiShiBo369/output/pacman-contribution-graph.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/DaiShiBo369/DaiShiBo369/output/pacman-contribution-graph.svg" alt="Pac-Man contribution animation" />
+</picture>
+
+<div align="center">
+  <i>Exploring the boundaries of intelligence and physical reality.</i>
+  <br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10152d,50:5145a8,100:00b9cf&amp;height=100&amp;section=footer" alt="Gradient footer" />
+</div>
